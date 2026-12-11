@@ -1,4 +1,4 @@
-2.4.0
+2.4.0 dsfasdfdsfdsfadsfsadfdsf
 =============
 * GitHub issues:
     * [#24229](https://github.com/magento/magento2/issues/24229) -- Unable to enable maintenance mode when env.php is read only (fixed in [magento/magento2#25790](https://github.com/magento/magento2/pull/25790))
